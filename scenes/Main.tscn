@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://carg2vnf38npp"]
+
+[ext_resource type="PackedScene" uid="uid://cklv5puwfa68d" path="res://scenes/Climber.tscn" id="1_elqb8"]
+
+[node name="Main" type="Node"]
+
+[node name="Climber" parent="." instance=ExtResource("1_elqb8")]
+position = Vector2(228, 327)

@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TowerClimber", "TowerClimber.csproj", "{BDFFC951-6694-4EEA-83BB-1A17F5BBCA27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BDFFC951-6694-4EEA-83BB-1A17F5BBCA27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDFFC951-6694-4EEA-83BB-1A17F5BBCA27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDFFC951-6694-4EEA-83BB-1A17F5BBCA27}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{BDFFC951-6694-4EEA-83BB-1A17F5BBCA27}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{BDFFC951-6694-4EEA-83BB-1A17F5BBCA27}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{BDFFC951-6694-4EEA-83BB-1A17F5BBCA27}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,32 @@
+[gd_scene load_steps=6 format=3 uid="uid://cklv5puwfa68d"]
+
+[ext_resource type="Script" uid="uid://u3tjx01xjgis" path="res://scripts/Climber.cs" id="1_cwrod"]
+[ext_resource type="Texture2D" uid="uid://ct72cavypovgk" path="res://assets/1.png" id="1_l220j"]
+[ext_resource type="Texture2D" uid="uid://c6hey2hr0tmcx" path="res://assets/2.png" id="2_cwrod"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_4vge2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_l220j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_cwrod")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_oxqc7"]
+size = Vector2(32, 32)
+
+[node name="Climber" type="Area2D"]
+script = ExtResource("1_cwrod")
+metadata/_edit_group_ = true
+
+[node name="ClimberAnimatedSprite" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_4vge2")
+
+[node name="ClimberHitbox" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_oxqc7")
